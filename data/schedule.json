@@ -48,6 +48,18 @@
     "type": "訪問実績"
   },
   {
+    "id": "V06",
+    "order": 0.75,
+    "title": "単独訪問：宜野湾そば（我如古）",
+    "window": "11月29日 訪問",
+    "date": "2026-11-29",
+    "storeIds": [
+      20
+    ],
+    "status": "completed",
+    "type": "訪問実績"
+  },
+  {
     "id": "R01",
     "order": 1,
     "title": "北部① 古宇利",
@@ -197,16 +209,15 @@
   {
     "id": "R12",
     "order": 12,
-    "title": "宜野湾② 我如古・嘉数・西原",
+    "title": "宜野湾② 嘉数・西原",
     "window": "1月中旬",
     "date": null,
     "storeIds": [
-      20,
       22,
       28
     ],
     "status": "planned",
-    "type": "1日（3店舗）"
+    "type": "半日"
   },
   {
     "id": "R13",
