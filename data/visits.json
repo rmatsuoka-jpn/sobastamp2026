@@ -71,6 +71,9 @@
   {
     "storeId": 23,
     "visitedDate": "2026-12-05",
-    "menu": "三枚そばセット"
+    "menu": "三枚そばセット",
+    "photos": [
+      "images/visits/2026-12-05_tada_sanmai.avif"
+    ]
   }
 ]
