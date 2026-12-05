@@ -60,6 +60,18 @@
     "type": "訪問実績"
   },
   {
+    "id": "V07",
+    "order": 0.85,
+    "title": "単独訪問：田多そば（浦添・内間）",
+    "window": "12月5日 訪問",
+    "date": "2026-12-05",
+    "storeIds": [
+      23
+    ],
+    "status": "completed",
+    "type": "訪問実績"
+  },
+  {
     "id": "R01",
     "order": 1,
     "title": "北部① 古宇利",
@@ -249,12 +261,12 @@
   {
     "id": "R15",
     "order": 15,
-    "title": "浦添① 内間・仲西",
+    "title": "浦添① 仲西・前田",
     "window": "2月後半",
     "date": null,
     "storeIds": [
-      23,
-      27
+      27,
+      24
     ],
     "status": "planned",
     "type": "半日・平日回収可"
@@ -262,15 +274,14 @@
   {
     "id": "R16",
     "order": 16,
-    "title": "浦添② 前田・大平・仲間",
+    "title": "浦添② 大平・仲間",
     "window": "2月後半",
     "date": null,
     "storeIds": [
-      24,
       25,
       26
     ],
     "status": "planned",
-    "type": "半日〜1日・平日回収可"
+    "type": "半日・平日回収可"
   }
 ]
