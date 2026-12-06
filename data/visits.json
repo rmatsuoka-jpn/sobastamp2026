@@ -75,5 +75,13 @@
     "photos": [
       "images/visits/2026-12-05_tada_sanmai.avif"
     ]
+  },
+  {
+    "storeId": 24,
+    "visitedDate": "2026-12-06",
+    "menu": "ゆし豆腐そば",
+    "photos": [
+      "images/visits/2026-12-06_tsukishiro_yushi.avif"
+    ]
   }
 ]
