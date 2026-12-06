@@ -72,6 +72,18 @@
     "type": "訪問実績"
   },
   {
+    "id": "V08",
+    "order": 0.9,
+    "title": "単独訪問：つきしろそば（浦添・前田）",
+    "window": "12月6日 訪問",
+    "date": "2026-12-06",
+    "storeIds": [
+      24
+    ],
+    "status": "completed",
+    "type": "訪問実績"
+  },
+  {
     "id": "R01",
     "order": 1,
     "title": "北部① 古宇利",
@@ -261,27 +273,15 @@
   {
     "id": "R15",
     "order": 15,
-    "title": "浦添① 仲西・前田",
+    "title": "浦添 残り3店舗（仲西・大平・仲間）",
     "window": "2月後半",
     "date": null,
     "storeIds": [
       27,
-      24
-    ],
-    "status": "planned",
-    "type": "半日・平日回収可"
-  },
-  {
-    "id": "R16",
-    "order": 16,
-    "title": "浦添② 大平・仲間",
-    "window": "2月後半",
-    "date": null,
-    "storeIds": [
       25,
       26
     ],
     "status": "planned",
-    "type": "半日・平日回収可"
+    "type": "半日〜1日・平日回収可"
   }
 ]
