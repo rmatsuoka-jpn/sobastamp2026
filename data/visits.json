@@ -87,6 +87,9 @@
   {
     "storeId": 37,
     "visitedDate": "2026-12-06",
-    "menu": "唐人そば"
+    "menu": "唐人そば",
+    "photos": [
+      "images/visits/2026-12-06_hiroshi_toujin.webp"
+    ]
   }
 ]
